@@ -1,0 +1,11 @@
+{
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "outputDirectory": "dist",
+  "rewrites": [{ "source": "/((?!assets/|.*\\.).*)", "destination": "/index.html" }],
+  "headers": [
+    { "source": "/admin/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/franchise/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/account/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+  ]
+}
