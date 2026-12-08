@@ -410,8 +410,6 @@ export function Home() {
         onFocus={() => setPause(true)}
         onBlur={() => setPause(false)}
       >
-        <IngredientAccent ingredient="basil" placement="hero" />
-        <IngredientAccent ingredient="dumplings" placement="hero-dumplings" />
         <div className="hero-art">
           <AnimatePresence initial={false}>
             <motion.div
@@ -438,6 +436,8 @@ export function Home() {
               </div>
             </motion.div>
           </AnimatePresence>
+          <IngredientAccent ingredient="basil" placement="hero" />
+          <IngredientAccent ingredient="dumplings" placement="hero-dumplings" />
         </div>
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
